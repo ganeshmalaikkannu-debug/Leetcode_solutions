@@ -6,12 +6,13 @@ Solved LeetCode problems for **[Ganesh](https://leetcode.com/u/Ganesh/)**, organ
 ![Easy](https://img.shields.io/badge/Easy-467%2F979-success)
 ![Medium](https://img.shields.io/badge/Medium-966%2F2160-yellow)
 ![Hard](https://img.shields.io/badge/Hard-220%2F998-red)
-![Java](https://img.shields.io/badge/Java-9%20solved-ED8B00?logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-12%20solved-ED8B00?logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-5%20solved-00599C?logo=cplusplus&logoColor=white)
 ![Contest Rating](https://img.shields.io/badge/Contest%20Rating-1641-blue)
 ![Streak](https://img.shields.io/badge/Max%20Streak-0%20days-orange)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--06-lightgrey)
 
-> **1,653 / 4,137** problems solved (30 currently attempting) · 11 topic folders in this repo · profile rank **5,830** · contest rating **1,641**.
+> **1,653 / 4,137** problems solved (30 currently attempting) · 18 topic folders in this repo · profile rank **5,830** · contest rating **1,641**.
 
 ---
 
@@ -30,17 +31,19 @@ Solved LeetCode problems for **[Ganesh](https://leetcode.com/u/Ganesh/)**, organ
 
 ## 👤 Profile Snapshot
 
-| Metric                 | Value                                                        |
-| ---------------------- | ------------------------------------------------------------ |
-| 🧠 Problems solved      | **1,653** / 4,137 (30 attempting)                            |
-| 🟢 Easy                 | **467** / 979                                                |
-| 🟡 Medium               | **966** / 2,160                                              |
-| 🔴 Hard                 | **220** / 998                                                |
-| ☕ Java                 | **9** problems                                               |
-| 🏆 Contest rating       | **1,641** (140 contests attended)                            |
-| 🌐 Site rank            | **5,830**                                                    |
-| 🎖️ Badges              | **20** — most recent: _1000 Days Badge_                      |
-| 🔥 Activity (past year) | **0** submissions · **0** active days · **0**-day max streak |
+| Metric                     | Value                                                        |
+| -------------------------- | ------------------------------------------------------------ |
+| 🧠 Problems solved          | **1,653** / 4,137 (30 attempting)                            |
+| 🟢 Easy                     | **467** / 979                                                |
+| 🟡 Medium                   | **966** / 2,160                                              |
+| 🔴 Hard                     | **220** / 998                                                |
+| ☕ Java                     | **12** problems                                              |
+| 💻 C++                      | **5** problems                                               |
+| 🔁 Solved in both languages | **0** problems                                               |
+| 🏆 Contest rating           | **1,641** (140 contests attended)                            |
+| 🌐 Site rank                | **5,830**                                                    |
+| 🎖️ Badges                  | **20** — most recent: _1000 Days Badge_                      |
+| 🔥 Activity (past year)     | **0** submissions · **0** active days · **0**-day max streak |
 
 ---
 
@@ -56,30 +59,37 @@ Solved LeetCode problems for **[Ganesh](https://leetcode.com/u/Ganesh/)**, organ
 
 Top 20 topics by problems solved (counted from this repo's topic folders):
 
-![Topic chart](https://quickchart.io/chart?w=900&h=500&c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Array%22%2C%20%22Simulation%22%2C%20%22Binary%20Search%22%2C%20%22Math%22%2C%20%22Two%20Pointers%22%2C%20%22Dynamic%20Programming%22%2C%20%22Hash%20Table%22%2C%20%22Matrix%22%2C%20%22Prefix%20Sum%22%2C%20%22Sorting%22%2C%20%22String%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Problems%20Solved%22%2C%20%22data%22%3A%20%5B7%2C%203%2C%202%2C%202%2C%202%2C%201%2C%201%2C%201%2C%201%2C%201%2C%201%5D%2C%20%22backgroundColor%22%3A%20%5B%22%234C9AFF%22%2C%20%22%2379E2F2%22%2C%20%22%2357D9A3%22%2C%20%22%23FFC400%22%2C%20%22%23FF991F%22%2C%20%22%23FF5630%22%2C%20%22%236554C0%22%2C%20%22%2300B8D9%22%2C%20%22%2336B37E%22%2C%20%22%238777D9%22%2C%20%22%234C9AFF%22%5D%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22display%22%3A%20false%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%2020%20Topics%20by%20Problems%20Solved%22%7D%7D%2C%20%22scales%22%3A%20%7B%22xAxes%22%3A%20%5B%7B%22ticks%22%3A%20%7B%22autoSkip%22%3A%20false%2C%20%22fontSize%22%3A%209%7D%7D%5D%7D%7D%7D)
+![Topic chart](https://quickchart.io/chart?w=900&h=500&c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Array%22%2C%20%22Hash%20Table%22%2C%20%22Math%22%2C%20%22Sorting%22%2C%20%22Binary%20Search%22%2C%20%22Simulation%22%2C%20%22String%22%2C%20%22Two%20Pointers%22%2C%20%22Dynamic%20Programming%22%2C%20%22Matrix%22%2C%20%22Stack%22%2C%20%22Bit%20Manipulation%22%2C%20%22Boyer%5Cu2013Moore%20Majority%20Vote%20Algorithm%22%2C%20%22Bracket%20Sequences%22%2C%20%22Counting%22%2C%20%22Divide%20and%20Conquer%22%2C%20%22Monotonic%20Stack%22%2C%20%22Prefix%20Sum%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Problems%20Solved%22%2C%20%22data%22%3A%20%5B13%2C%205%2C%204%2C%204%2C%203%2C%203%2C%203%2C%203%2C%202%2C%202%2C%202%2C%201%2C%201%2C%201%2C%201%2C%201%2C%201%2C%201%5D%2C%20%22backgroundColor%22%3A%20%5B%22%234C9AFF%22%2C%20%22%2379E2F2%22%2C%20%22%2357D9A3%22%2C%20%22%23FFC400%22%2C%20%22%23FF991F%22%2C%20%22%23FF5630%22%2C%20%22%236554C0%22%2C%20%22%2300B8D9%22%2C%20%22%2336B37E%22%2C%20%22%238777D9%22%2C%20%22%234C9AFF%22%2C%20%22%2379E2F2%22%2C%20%22%2357D9A3%22%2C%20%22%23FFC400%22%2C%20%22%23FF991F%22%2C%20%22%23FF5630%22%2C%20%22%236554C0%22%2C%20%22%2300B8D9%22%5D%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22display%22%3A%20false%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%2020%20Topics%20by%20Problems%20Solved%22%7D%7D%2C%20%22scales%22%3A%20%7B%22xAxes%22%3A%20%5B%7B%22ticks%22%3A%20%7B%22autoSkip%22%3A%20false%2C%20%22fontSize%22%3A%209%7D%7D%5D%7D%7D%7D)
 
 ---
 
 ## 🗂 Topics at a Glance
 
 <details>
-<summary><strong>Click to expand all 11 topic folders in this repo</strong></summary>
+<summary><strong>Click to expand all 18 topic folders in this repo</strong></summary>
 
 Counts are taken from this repo's own topic folders (the LeetCode profile card truncates its skill list). A problem tagged with several topics is counted under each.
 
-| Topic                                          | Solved  | Progress               |
-| ---------------------------------------------- | ------- | ---------------------- |
-| 🧮 [Array](Array)                               | **7**   | `████████████████████` |
-| 🎛️ [Simulation](Simulation)                    | **3**   | `█████████░░░░░░░░░░░` |
-| 🔍 [Binary Search](Binary%20Search)             | **2**   | `██████░░░░░░░░░░░░░░` |
-| ➗ [Math](Math)                                 | **2**   | `██████░░░░░░░░░░░░░░` |
-| 👉 [Two Pointers](Two%20Pointers)               | **2**   | `██████░░░░░░░░░░░░░░` |
-| 🧠 [Dynamic Programming](Dynamic%20Programming) | **1**   | `███░░░░░░░░░░░░░░░░░` |
-| 🔑 [Hash Table](Hash%20Table)                   | **1**   | `███░░░░░░░░░░░░░░░░░` |
-| 🔲 [Matrix](Matrix)                             | **1**   | `███░░░░░░░░░░░░░░░░░` |
-| ➕ [Prefix Sum](Prefix%20Sum)                   | **1**   | `███░░░░░░░░░░░░░░░░░` |
-| 📶 [Sorting](Sorting)                           | **1**   | `███░░░░░░░░░░░░░░░░░` |
-| 🔤 [String](String)                             | **1**   | `███░░░░░░░░░░░░░░░░░` |
+| Topic                                                                                      | Solved  | Progress               |
+| ------------------------------------------------------------------------------------------ | ------- | ---------------------- |
+| 🧮 [Array](Array)                                                                           | **13**  | `████████████████████` |
+| 🔑 [Hash Table](Hash%20Table)                                                               | **5**   | `████████░░░░░░░░░░░░` |
+| ➗ [Math](Math)                                                                             | **4**   | `██████░░░░░░░░░░░░░░` |
+| 📶 [Sorting](Sorting)                                                                       | **4**   | `██████░░░░░░░░░░░░░░` |
+| 🔍 [Binary Search](Binary%20Search)                                                         | **3**   | `█████░░░░░░░░░░░░░░░` |
+| 🎛️ [Simulation](Simulation)                                                                | **3**   | `█████░░░░░░░░░░░░░░░` |
+| 🔤 [String](String)                                                                         | **3**   | `█████░░░░░░░░░░░░░░░` |
+| 👉 [Two Pointers](Two%20Pointers)                                                           | **3**   | `█████░░░░░░░░░░░░░░░` |
+| 🧠 [Dynamic Programming](Dynamic%20Programming)                                             | **2**   | `███░░░░░░░░░░░░░░░░░` |
+| 🔲 [Matrix](Matrix)                                                                         | **2**   | `███░░░░░░░░░░░░░░░░░` |
+| 📚 [Stack](Stack)                                                                           | **2**   | `███░░░░░░░░░░░░░░░░░` |
+| 🧩 [Bit Manipulation](Bit%20Manipulation)                                                   | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| 📌 [Boyer–Moore Majority Vote Algorithm](Boyer%E2%80%93Moore%20Majority%20Vote%20Algorithm) | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| 🔣 [Bracket Sequences](Bracket%20Sequences)                                                 | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| 🔢 [Counting](Counting)                                                                     | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| ⚔️ [Divide and Conquer](Divide%20and%20Conquer)                                            | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| 📈 [Monotonic Stack](Monotonic%20Stack)                                                     | **1**   | `██░░░░░░░░░░░░░░░░░░` |
+| ➕ [Prefix Sum](Prefix%20Sum)                                                               | **1**   | `██░░░░░░░░░░░░░░░░░░` |
 
 </details>
 
@@ -141,7 +151,7 @@ Every problem folder — e.g. [`Array/1-two-sum`](Array/1-two-sum) — follows t
 ## 📝 Notes
 
 - The **1,653 / 4,137** headline number and the difficulty split come straight from the LeetCode profile card, so they're the ground truth. The topic table and chart are counted from this repo's folders.
-- This repo has 9 unique problem folders. A problem gets its own folder under **every** topic tag it carries (cross-listing), so topic counts add up to more than that.
+- This repo has 17 unique problem folders. A problem gets its own folder under **every** topic tag it carries (cross-listing), so topic counts add up to more than that.
 - `_uncategorized` holds problems that haven't been assigned a topic tag yet.
 - Charts are rendered live via [QuickChart](https://quickchart.io/) — if they don't load, GitHub may be rate-limiting the embed; refresh or view the image URL directly.
 - Contributions/PRs aren't expected (this is a personal solutions log), but feel free to fork it for your own practice tracker.
